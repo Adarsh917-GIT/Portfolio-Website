@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Adarsh Rangarajan — AI/ML Engineer</title>
+  <meta name="description"
+    content="Portfolio of Adarsh Rangarajan — B.Tech AI/ML Student at Universal AI University. Curious mind, creative thinker, aspiring AI engineer." />
+  <meta property="og:title" content="Adarsh Rangarajan — AI/ML Engineer" />
+  <meta property="og:description"
+    content="B.Tech AI/ML Student passionate about building intelligent systems and creative solutions." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+  <!-- ═══════════════════════════════════════════════
+     HERO SECTION (liquid sculpture style)
+═══════════════════════════════════════════════ -->
+  <section id="hero" class="hero" aria-label="Hero">
+    <!-- Backdrop word -->
+    <div class="hero-backdrop" aria-hidden="true">Adarsh</div>
+
+    <!-- WebGL Canvas (progressive enhancement) -->
+    <canvas id="heroCanvas" class="hero-canvas" aria-hidden="true"></canvas>
+
+    <!-- Static fallback image -->
+    <img id="heroFallback" class="hero-fallback"
+      src="https://cdn.21st.dev/assets/mirror/a1/a1fa387b6e417b26a25f317559c87cce4d241c1052c52a2b3bc2966b2aaf9b65.webp"
+      alt="" crossorigin="anonymous" />
+
+    <!-- Nav -->
+    <nav class="hero-nav" aria-label="Primary navigation">
+      <a href="#" class="hero-brand">Adarsh®</a>
+      <ul class="hero-links">
+        <li><a class="hero-link" href="#about">About</a></li>
+        <li><a class="hero-link" href="#skills">Skills</a></li>
+        <li><a class="hero-link" href="#projects">Projects</a></li>
+        <li><a class="hero-link" href="#education">Education</a></li>
+        <li class="hero-keep">
+          <button id="themeToggle" class="hero-theme-btn" aria-label="Switch theme" type="button">
+            <svg id="sunIcon" width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <circle cx="8" cy="8" r="3.2" stroke="currentColor" stroke-width="1.3" />
+              <path
+                d="M8 1.2v1.6M8 13.2v1.6M1.2 8h1.6M13.2 8h1.6M3.2 3.2l1.1 1.1M11.7 11.7l1.1 1.1M3.2 12.8l1.1-1.1M11.7 4.3l1.1-1.1"
+                stroke="currentColor" stroke-width="1.3" stroke-linecap="round" />
+            </svg>
+            <svg id="moonIcon" width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true"
+              style="display:none">
+              <path d="M13.6 10.1A5.9 5.9 0 0 1 5.9 2.4a5.9 5.9 0 1 0 7.7 7.7Z" stroke="currentColor" stroke-width="1.3"
+                stroke-linejoin="round" />
+            </svg>
+          </button>
+        </li>
+        <li class="hero-keep">
+          <a class="hero-navcta" href="#contact">Contact</a>
+        </li>
+      </ul>
+    </nav>
+
+    <!-- Hint -->
+    <div id="heroHint" class="hero-hint" aria-hidden="true">
+      Move across the form
+    </div>
+
+    <div class="hero-spacer"></div>
+
+    <!-- Copy -->
+    <div class="hero-content">
+      <div>
+        <p class="hero-eyebrow">B-Tech AI/ML Student — India</p>
+        <h1 class="hero-h1">
+          <span class="hero-line">Curious mind.</span>
+          <span class="hero-line">Creative thinker. <em class="hero-accent">Aspiring AI Engineer.</em></span>
+        </h1>
+      </div>
+      <div class="hero-aside">
+        <p class="hero-body">I'm a first-year B.Tech student specializing in Artificial Intelligence and Machine
+          Learning, passionate about exploring technology, building creative solutions, and turning ideas into reality.
+        </p>
+        <div class="hero-ctas">
+          <a class="hero-btn" href="#projects">
+            View Projects
+            <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+              <path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"
+                stroke-linejoin="round" />
+            </svg>
+          </a>
+          <a class="hero-txt" href="resume.pdf" download="Adarsh_Rangarajan_Resume.pdf">
+            Download Resume
+            <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+              <path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"
+                stroke-linejoin="round" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════
+     ABOUT
+═══════════════════════════════════════════════ -->
+  <section id="about" class="section" aria-labelledby="about-heading">
+    <div class="container">
+      <div class="section-label reveal">About</div>
+      <div class="about-grid">
+        <div class="reveal">
+          <h2 id="about-heading" class="section-title">Always curious,<br /><em class="accent-italic">always
+              building.</em></h2>
+        </div>
+        <div class="about-body reveal">
+          <p>I'm <strong>Adarsh Rangarajan</strong>, a first-year B.Tech student in Artificial Intelligence &amp;
+            Machine Learning at Universal AI University. I'm passionate about the intersection of technology and
+            creativity — whether it's training a model, designing a UI, or editing a video.</p>
+          <p>I enjoy working with code, experimenting with web development, and understanding how AI can solve
+            real-world problems. Outside of tech, I work with Photoshop and Premiere Pro to bring visual ideas to life.
+          </p>
+          <p>Always curious, always learning, and always building — that's the mindset I bring to everything I do.</p>
+          <div class="about-links">
+            <a href="https://github.com/Adarsh917-GIT" target="_blank" rel="noopener" class="about-link">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path
+                  d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2z" />
+              </svg>
+              GitHub
+            </a>
+            <a href="https://www.linkedin.com/in/adarsh-rangarajan" target="_blank" rel="noopener" class="about-link">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path
+                  d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+              </svg>
+              LinkedIn
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════
+     SKILLS
+═══════════════════════════════════════════════ -->
+  <section id="skills" class="section section-alt" aria-labelledby="skills-heading">
+    <div class="container">
+      <div class="section-label reveal">Skills</div>
+      <h2 id="skills-heading" class="section-title reveal">What I work<br /><em class="accent-italic">with.</em></h2>
+      <div class="skills-grid">
+        <div class="skill-group reveal">
+          <div class="skill-group-label">Languages</div>
+          <div class="badges">
+            <span class="badge">HTML</span>
+            <span class="badge">CSS</span>
+            <span class="badge">JavaScript</span>
+          </div>
+        </div>
+        <div class="skill-group reveal" style="transition-delay:.08s">
+          <div class="skill-group-label">Tools</div>
+          <div class="badges">
+            <span class="badge">Adobe Photoshop</span>
+            <span class="badge">Adobe Premiere Pro</span>
+            <span class="badge">Git / GitHub</span>
+            <span class="badge">VS Code</span>
+          </div>
+        </div>
+        <div class="skill-group reveal" style="transition-delay:.16s">
+          <div class="skill-group-label">Currently Learning</div>
+          <div class="badges">
+            <span class="badge badge-accent">Python</span>
+            <span class="badge badge-accent">Machine Learning</span>
+            <span class="badge badge-accent">React</span>
+            <span class="badge badge-accent">Next.js</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════
+     PROJECTS (IconFolder style)
+═══════════════════════════════════════════════ -->
+  <section id="projects" class="section" aria-labelledby="projects-heading">
+    <div class="container">
+      <div class="section-label reveal">Projects</div>
+      <h2 id="projects-heading" class="section-title reveal">Things I've<br /><em class="accent-italic">built.</em></h2>
+      <div class="projects-grid">
+
+        <!-- Project Card: Web Dev -->
+        <article class="project-folder reveal" data-index="0" tabindex="0" role="button" aria-expanded="false"
+          aria-label="Web Development Project">
+          <div class="pf-glow"></div>
+          <div class="pf-back"></div>
+          <!-- Icons fanned out -->
+          <div class="pf-icons" aria-hidden="true">
+            <div class="pf-icon" style="--i:0">
+              <div class="pf-tile" style="background:linear-gradient(135deg,#e34c26,#c0392b)">
+                <svg viewBox="0 0 24 24" width="55%" height="55%" fill="#fff" aria-hidden="true">
+                  <path
+                    d="M1.5 0h21l-1.91 21.563L11.977 24l-8.564-2.438L1.5 0zm7.031 9.75l-.232-2.718 10.059.003.23-2.622L5.412 4.41l.698 8.01h9.126l-.326 3.426-2.91.804-2.955-.81-.188-2.11H6.248l.33 4.171L12 19.351l5.379-1.443.744-8.157H8.531z" />
+                </svg>
+              </div>
+            </div>
+            <div class="pf-icon" style="--i:1">
+              <div class="pf-tile" style="background:linear-gradient(135deg,#1572b6,#0d5f9e)">
+                <svg viewBox="0 0 24 24" width="55%" height="55%" fill="#fff" aria-hidden="true">
+                  <path
+                    d="M1.5 0h21l-1.91 21.563L11.977 24l-8.565-2.438L1.5 0zm17.09 4.413L5.41 4.41l.213 2.622 10.125.002-.255 2.716h-6.64l.24 2.573h6.182l-.366 3.523-2.91.804-2.956-.81-.188-2.11h-2.61l.329 4.171L12 19.351l5.387-1.443.788-8.954-.079.829.494-5.37z" />
+                </svg>
+              </div>
+            </div>
+            <div class="pf-icon" style="--i:2">
+              <div class="pf-tile" style="background:linear-gradient(135deg,#f7df1e,#d4b800)">
+                <svg viewBox="0 0 24 24" width="55%" height="55%" fill="#000" aria-hidden="true">
+                  <path
+                    d="M0 0h24v24H0V0zm22.034 18.276c-.175-1.095-.888-2.015-3.003-2.873-.736-.345-1.554-.585-1.797-1.14-.091-.33-.105-.51-.046-.705.15-.646.915-.84 1.515-.66.39.12.75.42.976.9 1.034-.676 1.034-.676 1.755-1.125-.27-.42-.404-.601-.586-.78-.63-.705-1.469-1.065-2.834-1.034l-.705.089c-.676.165-1.32.525-1.71 1.005-1.14 1.291-.811 3.541.569 4.471 1.365 1.02 3.361 1.244 3.616 2.205.24 1.17-.87 1.545-1.966 1.41-.811-.18-1.26-.586-1.755-1.336l-1.83 1.051c.21.48.45.689.81 1.109 1.74 1.756 6.09 1.666 6.871-1.004.029-.09.24-.705.074-1.65l.046.067zm-8.983-7.245h-2.248c0 1.938-.009 3.864-.009 5.805 0 1.232.063 2.363-.138 2.711-.33.689-1.18.601-1.566.48-.396-.196-.597-.466-.83-.855-.063-.105-.11-.196-.127-.196l-1.825 1.125c.305.63.75 1.172 1.324 1.517.855.51 2.004.675 3.207.405.783-.226 1.458-.691 1.811-1.411.51-.93.402-2.07.397-3.346.012-2.054 0-4.109 0-6.179l.004-.056z" />
+                </svg>
+              </div>
+            </div>
+            <div class="pf-icon" style="--i:3">
+              <div class="pf-tile" style="background:linear-gradient(135deg,#61dafb,#20b2d9)">
+                <svg viewBox="0 0 24 24" width="55%" height="55%" fill="#20232a" aria-hidden="true">
+                  <path
+                    d="M14.23 12.004a2.236 2.236 0 0 1-2.235 2.236 2.236 2.236 0 0 1-2.236-2.236 2.236 2.236 0 0 1 2.235-2.236 2.236 2.236 0 0 1 2.236 2.236zm2.648-10.69c-1.346 0-3.107.96-4.888 2.622-1.78-1.653-3.542-2.602-4.887-2.602-.41 0-.783.093-1.106.278-1.375.793-1.683 3.264-.973 6.365C1.98 8.917 0 10.42 0 12.004c0 1.59 1.99 3.097 5.043 4.03-.704 3.113-.39 5.588.988 6.38.32.187.69.275 1.102.275 1.345 0 3.107-.96 4.888-2.624 1.78 1.654 3.542 2.603 4.887 2.603.41 0 .783-.09 1.106-.275 1.374-.792 1.683-3.263.973-6.365C22.02 15.096 24 13.59 24 12.004c0-1.59-1.99-3.097-5.043-4.032.704-3.11.39-5.587-.988-6.38a2.167 2.167 0 0 0-1.092-.278zm-.005 1.09c.245 0 .46.052.618.144.554.32.838 1.317.666 2.62-.047.369-.144.751-.266 1.139-.647-.194-1.364-.372-2.13-.506A26.58 26.58 0 0 0 14.9 3.73c.752-.545 1.464-.836 1.975-.836zm-6.44 1.08c.515 0 1.226.29 1.977.833-.456.438-.9.96-1.322 1.554-.765.134-1.48.312-2.127.505-.123-.39-.22-.772-.268-1.14-.17-1.304.115-2.3.668-2.62a1.1 1.1 0 0 1 .63-.154l-.558.022zM12 8.1c.474 0 .974.03 1.484.088-.287.47-.574.965-.842 1.49-.288.54-.56 1.084-.82 1.628a48.41 48.41 0 0 0-1.64 0c-.26-.544-.532-1.088-.82-1.628-.268-.525-.555-1.02-.842-1.49.51-.058 1.01-.088 1.48-.088zm-4.4.534a46.61 46.61 0 0 1 1.626.49c-.21.606-.39 1.228-.524 1.853-.572.106-1.11.232-1.604.37-.32-.953-.484-1.845-.49-2.6.31-.064.646-.1.992-.113zm8.8 0c.346.013.682.05.992.113-.006.755-.17 1.647-.49 2.6a23.1 23.1 0 0 0-1.604-.37 22.76 22.76 0 0 0-.524-1.853c.534-.185 1.084-.353 1.626-.49zM3.54 10.04c.37 0 .76.02 1.165.058.125.578.307 1.178.545 1.79A25.3 25.3 0 0 0 4.7 13.68a15.16 15.16 0 0 1-1.16-.38C2.16 12.826 1.5 12.35 1.5 12.004c0-.348.66-.822 2.04-1.303zM20.46 10.04c1.38.48 2.04.955 2.04 1.303 0 .346-.66.822-2.04 1.303-.365.127-.747.238-1.148.338a25.3 25.3 0 0 0-.55-1.792c.238-.612.42-1.212.545-1.79.4-.038.79-.058 1.153-.062zm-7.07 3.25a50.4 50.4 0 0 1 .82 1.627c.287.537.558 1.074.82 1.604-.514.058-1.02.087-1.53.087-.51 0-1.016-.03-1.53-.087.26-.53.533-1.067.82-1.604.287-.538.554-1.08.82-1.627zm-5.74.79a23.1 23.1 0 0 0 1.604.37c.135.625.314 1.248.523 1.854a46.6 46.6 0 0 1-1.626-.49c-.32-.953-.484-1.845-.49-2.6.31.064.645.1.99.113l-.001-.247zm11.476 0c.346-.013.682-.05.992-.113-.006.755-.17 1.647-.49 2.6a46.61 46.61 0 0 1-1.626.49c.21-.606.39-1.229.524-1.854.57-.106 1.108-.232 1.6-.37l-.001.247zM8.04 15.7c.647.194 1.363.372 2.13.506.42.597.865 1.118 1.322 1.554-.75.543-1.462.834-1.977.834-.235 0-.46-.052-.618-.145-.554-.32-.838-1.317-.666-2.62.046-.37.144-.752.266-1.14zm7.92 0c.123.388.22.77.268 1.14.17 1.303-.115 2.3-.668 2.62a1.1 1.1 0 0 1-.618.144c-.515 0-1.226-.29-1.977-.833.457-.436.902-.957 1.322-1.554.766-.134 1.48-.312 2.127-.505l-.454-.012z" />
+                </svg>
+              </div>
+            </div>
+          </div>
+          <!-- Glass front pocket -->
+          <div class="pf-front">
+            <div class="pf-front-edge"></div>
+            <h3 class="pf-title">Web Development</h3>
+            <div class="pf-tags">
+              <span class="pf-tag">HTML</span>
+              <span class="pf-tag">CSS</span>
+              <span class="pf-tag">JavaScript</span>
+              <span class="pf-tag">React</span>
+            </div>
+            <p class="pf-desc">A collection of responsive web projects demonstrating modern UI/UX principles, clean
+              code, and interactive design using core web technologies.</p>
+            <div class="pf-links">
+              <a href="https://github.com/Adarsh917-GIT" target="_blank" rel="noopener" class="pf-link"
+                onclick="event.stopPropagation()">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2z" />
+                </svg>
+                GitHub
+              </a>
+            </div>
+          </div>
+          <!-- Pill -->
+          <div class="pf-pill" aria-hidden="true">
+            <span class="pf-pill-icon" style="background:linear-gradient(135deg,#e34c26,#c0392b)"><svg
+                viewBox="0 0 24 24" width="60%" height="60%" fill="#fff">
+                <path
+                  d="M1.5 0h21l-1.91 21.563L11.977 24l-8.564-2.438L1.5 0zm7.031 9.75l-.232-2.718 10.059.003.23-2.622L5.412 4.41l.698 8.01h9.126l-.326 3.426-2.91.804-2.955-.81-.188-2.11H6.248l.33 4.171L12 19.351l5.379-1.443.744-8.157H8.531z" />
+              </svg></span>
+            <span class="pf-pill-icon" style="background:linear-gradient(135deg,#1572b6,#0d5f9e)"><svg
+                viewBox="0 0 24 24" width="60%" height="60%" fill="#fff">
+                <path
+                  d="M1.5 0h21l-1.91 21.563L11.977 24l-8.565-2.438L1.5 0zm17.09 4.413L5.41 4.41l.213 2.622 10.125.002-.255 2.716h-6.64l.24 2.573h6.182l-.366 3.523-2.91.804-2.956-.81-.188-2.11h-2.61l.329 4.171L12 19.351l5.387-1.443.788-8.954-.079.829.494-5.37z" />
+              </svg></span>
+            <span class="pf-pill-icon" style="background:linear-gradient(135deg,#f7df1e,#d4b800)"><svg
+                viewBox="0 0 24 24" width="60%" height="60%" fill="#000">
+                <path
+                  d="M0 0h24v24H0V0zm22.034 18.276c-.175-1.095-.888-2.015-3.003-2.873-.736-.345-1.554-.585-1.797-1.14-.091-.33-.105-.51-.046-.705.15-.646.915-.84 1.515-.66.39.12.75.42.976.9 1.034-.676 1.034-.676 1.755-1.125-.27-.42-.404-.601-.586-.78-.63-.705-1.469-1.065-2.834-1.034l-.705.089c-.676.165-1.32.525-1.71 1.005-1.14 1.291-.811 3.541.569 4.471 1.365 1.02 3.361 1.244 3.616 2.205.24 1.17-.87 1.545-1.966 1.41-.811-.18-1.26-.586-1.755-1.336l-1.83 1.051c.21.48.45.689.81 1.109 1.74 1.756 6.09 1.666 6.871-1.004.029-.09.24-.705.074-1.65l.046.067zm-8.983-7.245h-2.248c0 1.938-.009 3.864-.009 5.805 0 1.232.063 2.363-.138 2.711-.33.689-1.18.601-1.566.48-.396-.196-.597-.466-.83-.855-.063-.105-.11-.196-.127-.196l-1.825 1.125c.305.63.75 1.172 1.324 1.517.855.51 2.004.675 3.207.405.783-.226 1.458-.691 1.811-1.411.51-.93.402-2.07.397-3.346.012-2.054 0-4.109 0-6.179l.004-.056z" />
+              </svg></span>
+          </div>
+        </article>
+
+        <!-- Project Card: Creative Media -->
+        <article class="project-folder reveal" data-index="1" tabindex="0" role="button" aria-expanded="false"
+          aria-label="Creative Media Project" style="transition-delay:.1s">
+          <div class="pf-glow" style="--glow-color:rgba(153,153,255,.16)"></div>
+          <div class="pf-back pf-back-r"></div>
+          <div class="pf-icons" aria-hidden="true">
+            <!-- Premiere Pro -->
+            <div class="pf-icon" style="--i:0">
+              <div class="pf-tile" style="background:#00005b">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/4/40/Adobe_Premiere_Pro_CC_icon.svg"
+                  alt="Adobe Premiere Pro" width="100%" height="100%"
+                  style="display:block; width:100%; height:100%; object-fit:cover;" aria-hidden="true"
+                  onerror="this.style.display='none';this.nextElementSibling.style.display='block';" />
+                <svg viewBox="0 0 100 100" width="78%" height="78%" fill="#9999ff" style="display:none;" aria-hidden="true">
+                  <rect x="6" y="6" width="88" height="88" rx="20" fill="none" stroke="#9999ff" stroke-width="3.5"
+                    stroke-opacity="0.9" />
+                  <path
+                    d="M35.97 55.01L35.97 66.1L28.72 66.1L28.72 33.9L40.08 33.9C48.2 33.9 52.26 37.32 52.26 44.16C52.26 47.39 51.09 50.01 48.76 52.01C46.44 54.01 43.33 55.01 39.43 55.01M35.97 39.47L35.97 49.51L38.83 49.51C42.69 49.51 44.62 47.81 44.62 44.43C44.62 41.12 42.69 39.47 38.83 39.47M71.28 49.51C70.43 49.04 69.43 48.81 68.29 48.81C66.75 48.81 65.55 49.37 64.68 50.51C63.81 51.64 63.38 53.17 63.38 55.12L63.38 66.1L56.28 66.1L56.28 43.1L63.38 43.1L63.38 47.37L63.47 47.37C64.59 44.26 66.61 42.7 69.53 42.7C70.28 42.7 70.86 42.79 71.28 42.97" />
+                </svg>
+              </div>
+            </div>
+            <!-- Photoshop -->
+            <div class="pf-icon" style="--i:1">
+              <div class="pf-tile" style="background:#001e36">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/a/af/Adobe_Photoshop_CC_icon.svg"
+                  alt="Adobe Photoshop" width="100%" height="100%"
+                  style="display:block; width:100%; height:100%; object-fit:cover;" aria-hidden="true"
+                  onerror="this.style.display='none';this.nextElementSibling.style.display='block';" />
+                <svg viewBox="0 0 100 100" width="78%" height="78%" fill="#31a8ff" style="display:none;"
+                  aria-hidden="true">
+                  <rect x="6" y="6" width="88" height="88" rx="20" fill="none" stroke="#31a8ff" stroke-width="3.5"
+                    stroke-opacity="0.9" />
+                  <path
+                    d="M35.4 54.73L35.4 65.82L28.15 65.82L28.15 33.61L39.51 33.61C47.63 33.61 51.68 37.04 51.68 43.88C51.68 47.11 50.52 49.73 48.19 51.73C45.86 53.73 42.75 54.73 38.86 54.73M35.4 39.19L35.4 49.23L38.25 49.23C42.12 49.23 44.05 47.53 44.05 44.15C44.05 40.84 42.12 39.19 38.25 39.19M54.2 65.22L54.2 59.47C55.37 60.17 56.53 60.7 57.69 61.04C58.85 61.38 59.95 61.56 60.98 61.56C62.24 61.56 63.23 61.38 63.96 61.04C64.69 60.7 65.05 60.17 65.05 59.47C65.05 59.02 64.88 58.64 64.55 58.34C64.23 58.04 63.8 57.78 63.29 57.56C62.77 57.33 62.2 57.13 61.59 56.95C60.98 56.77 60.38 56.57 59.82 56.35C58.9 56 58.1 55.63 57.4 55.23C56.7 54.84 56.12 54.38 55.65 53.85C55.18 53.33 54.82 52.72 54.57 52.03C54.32 51.34 54.2 50.53 54.2 49.58C54.2 48.3 54.48 47.19 55.04 46.26C55.6 45.33 56.35 44.57 57.29 43.98C58.22 43.39 59.3 42.95 60.5 42.68C61.71 42.4 62.96 42.26 64.26 42.26C65.28 42.26 66.31 42.34 67.36 42.5C68.41 42.66 69.44 42.88 70.46 43.18L70.46 48.66C69.56 48.14 68.6 47.75 67.58 47.48C66.55 47.22 65.54 47.09 64.55 47.09C64.09 47.09 63.65 47.13 63.24 47.21C62.83 47.3 62.47 47.42 62.15 47.57C61.84 47.73 61.59 47.93 61.41 48.18C61.23 48.43 61.14 48.71 61.14 49.02C61.14 49.44 61.28 49.8 61.54 50.1C61.81 50.4 62.17 50.66 62.6 50.88C63.03 51.09 63.52 51.29 64.05 51.46C64.58 51.63 65.11 51.81 65.63 51.99C66.58 52.32 67.43 52.68 68.19 53.07C68.96 53.46 69.61 53.91 70.16 54.44C70.71 54.96 71.12 55.57 71.42 56.28C71.71 56.98 71.85 57.82 71.85 58.79C71.85 60.16 71.56 61.32 70.97 62.29C70.38 63.25 69.59 64.04 68.61 64.64C67.63 65.25 66.5 65.69 65.22 65.97C63.94 66.25 62.61 66.39 61.23 66.39C58.7 66.39 56.36 66 54.2 65.22" />
+                </svg>
+              </div>
+            </div>
+            <!-- Figma -->
+            <div class="pf-icon" style="--i:2">
+              <div class="pf-tile" style="background:linear-gradient(135deg,#242424,#121212)">
+                <svg viewBox="0 0 200 300" width="34%" height="51%" aria-hidden="true">
+                  <path fill="#0acf83" d="M50 300c27.6 0 50-22.4 50-50v-50H50c-27.6 0-50 22.4-50 50s22.4 50 50 50z" />
+                  <path fill="#a259ff" d="M0 150c0-27.6 22.4-50 50-50h50v100H50c-27.6 0-50-22.4-50-50z" />
+                  <path fill="#f24e1e" d="M0 50C0 22.4 22.4 0 50 0h50v100H50C22.4 100 0 77.6 0 50z" />
+                  <path fill="#ff7262" d="M100 0h50c27.6 0 50 22.4 50 50s-22.4 50-50 50h-50V0z" />
+                  <path fill="#1abcfe" d="M200 150c0 27.6-22.4 50-50 50s-50-22.4-50-50 22.4-50 50-50 50 22.4 50 50z" />
+                </svg>
+              </div>
+            </div>
+            <!-- After Effects -->
+            <div class="pf-icon" style="--i:3">
+              <div class="pf-tile" style="background:#00005b">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/f/f8/Adobe_After_Effects_CC_2026_icon.svg"
+                  alt="Adobe After Effects" width="100%" height="100%"
+                  style="display:block; width:100%; height:100%; object-fit:cover;" aria-hidden="true"
+                  onerror="this.src='https://upload.wikimedia.org/wikipedia/commons/c/cb/Adobe_After_Effects_CC_icon.svg';this.onerror=function(){this.style.display='none';this.nextElementSibling.style.display='block';};" />
+                <svg viewBox="0 0 100 100" width="78%" height="78%" fill="#d291ff" style="display:none;" aria-hidden="true">
+                  <rect x="6" y="6" width="88" height="88" rx="20" fill="none" stroke="#d291ff" stroke-width="3.5"
+                    stroke-opacity="0.9" />
+                  <path
+                    d="M53.9 65.82L45.99 65.82L43.7 58.66L32.24 58.66L29.98 65.82L22.11 65.82L33.84 33.61L42.44 33.61M42.04 53.09L38.58 42.26C38.32 41.45 38.14 40.49 38.04 39.36L37.86 39.36C37.78 40.31 37.6 41.24 37.3 42.17L33.79 53.09ZM77.89 56.35L62.88 56.35C63.12 59.68 65.22 61.35 69.19 61.35C71.72 61.35 73.95 60.76 75.86 59.56L75.86 64.68C73.74 65.82 70.97 66.39 67.58 66.39C63.86 66.39 60.98 65.36 58.93 63.3C56.88 61.24 55.85 58.37 55.85 54.68C55.85 50.86 56.96 47.84 59.18 45.61C61.39 43.38 64.12 42.26 67.35 42.26C70.71 42.26 73.3 43.26 75.13 45.25C76.97 47.24 77.89 49.94 77.89 53.36M71.3 51.99C71.3 48.69 69.97 47.05 67.31 47.05C66.17 47.05 65.18 47.52 64.35 48.46C63.52 49.4 63.02 50.58 62.84 51.99" />
+                </svg>
+              </div>
+            </div>
+          </div>
+          <div class="pf-front">
+            <div class="pf-front-edge pf-front-edge-r"></div>
+            <h3 class="pf-title">Creative Media</h3>
+            <div class="pf-tags">
+              <span class="pf-tag">Premiere Pro</span>
+              <span class="pf-tag">Photoshop</span>
+              <span class="pf-tag">Figma</span>
+              <span class="pf-tag">After Effects</span>
+            </div>
+            <p class="pf-desc">Visual design and video editing projects — from photo manipulation and graphic design to
+              video production and motion graphics.</p>
+            <div class="pf-links">
+              <a href="https://www.behance.net/ashverse" target="_blank" rel="noopener" class="pf-link"
+                onclick="event.stopPropagation()">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M22 7h-7v2h7V7m1.72 10c-.4-.9-1.02-1.6-1.87-2.1-.85-.5-1.83-.75-2.95-.75-1.12 0-2.12.23-3 .7-.88.47-1.57 1.13-2.07 1.99-.5.86-.75 1.86-.75 3 0 1.15.25 2.16.75 3.03.5.87 1.2 1.53 2.09 1.98.89.45 1.89.68 3 .68 1.45 0 2.7-.35 3.75-1.05 1.05-.7 1.75-1.67 2.1-2.9h-3.32c-.22.5-.58.9-1.08 1.2-.5.3-1.08.45-1.75.45-.62 0-1.17-.13-1.65-.4-.48-.27-.85-.66-1.1-1.17-.25-.51-.38-1.11-.38-1.8h9.32v-.42c0-.98-.22-1.8-.65-2.45m-3.47 1c.42 0 .78.14 1.07.42.29.28.48.67.57 1.17h-3.28c.1-.5.3-.89.58-1.17.28-.28.64-.42 1.06-.42M8.13 15.65c1.17 0 2.1-.32 2.78-.96.68-.64 1.02-1.53 1.02-2.67 0-1.1-.33-1.96-.98-2.57-.65-.61-1.53-.92-2.64-.92H1V21h7.32c1.23 0 2.2-.32 2.9-.95.7-.63 1.05-1.52 1.05-2.68 0-.95-.25-1.7-.75-2.25-.5-.55-1.2-1-2.09-1.35m-4.13-5.2h3.42c.63 0 1.11.14 1.44.43.33.29.5.69.5 1.21 0 .5-.17.89-.5 1.17-.33.28-.81.42-1.44.42H4v-3.23m0 7.82v-3.75h3.65c.67 0 1.18.15 1.52.45.34.3.51.74.51 1.32 0 .58-.17 1.02-.51 1.32-.34.3-.85.45-1.52.45H4z" />
+                </svg>
+                Behance
+              </a>
+            </div>
+          </div>
+          <div class="pf-pill" aria-hidden="true">
+            <span class="pf-pill-icon" style="background:#00005b"><img
+                src="https://upload.wikimedia.org/wikipedia/commons/4/40/Adobe_Premiere_Pro_CC_icon.svg" alt="Premiere Pro"
+                width="100%" height="100%" style="display:block; width:100%; height:100%; object-fit:cover;" /></span>
+            <span class="pf-pill-icon" style="background:#001e36"><img
+                src="https://upload.wikimedia.org/wikipedia/commons/a/af/Adobe_Photoshop_CC_icon.svg" alt="Photoshop"
+                width="100%" height="100%" style="display:block; width:100%; height:100%; object-fit:cover;" /></span>
+            <span class="pf-pill-icon" style="background:linear-gradient(135deg,#a259ff,#f24e1e)"></span>
+            <span class="pf-pill-icon" style="background:#00005b"><img
+                src="https://upload.wikimedia.org/wikipedia/commons/f/f8/Adobe_After_Effects_CC_2026_icon.svg" alt="After Effects"
+                width="100%" height="100%" style="display:block; width:100%; height:100%; object-fit:cover;"
+                onerror="this.src='https://upload.wikimedia.org/wikipedia/commons/c/cb/Adobe_After_Effects_CC_icon.svg';" /></span>
+          </div>
+        </article>
+
+        <!-- Project Card: Game Development -->
+        <article class="project-folder reveal" data-index="2" tabindex="0" role="button" aria-expanded="false"
+          aria-label="Game Development Project" style="transition-delay:.2s">
+          <div class="pf-glow" style="--glow-color:rgba(71,140,191,.22)"></div>
+          <div class="pf-back"></div>
+          <div class="pf-icons pf-icons-2" aria-hidden="true">
+            <!-- Unity -->
+            <div class="pf-icon" style="--i:0; --k:-0.5">
+              <div class="pf-tile" style="background:linear-gradient(135deg,#1f2937,#111827)">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/1/19/Unity_Technologies_logo.svg"
+                  alt="Unity Technologies" width="100%" height="100%"
+                  style="display:block; width:65%; height:65%; object-fit:contain; filter:brightness(0) invert(1);" aria-hidden="true"
+                  onerror="this.style.display='none';this.nextElementSibling.style.display='block';" />
+                <svg viewBox="0 0 24 24" width="60%" height="60%" fill="#ffffff" style="display:none;" aria-hidden="true">
+                  <path d="M10.47 0L2.73 4.47v8.94l3.87-2.23V6.71l3.87-2.24 3.87 2.24v4.47l3.87 2.23V4.47L10.47 0zm3.06 6.71l-3.06-1.77-3.06 1.77v3.54l3.06 1.77 3.06-1.77V6.71zM1.96 15.65L9.7 20.12v-4.47L5.83 13.41 1.96 15.65zm16.21-2.24l-3.87 2.24v4.47l7.74-4.47-3.87-2.24zM10.47 24l7.74-4.47v-8.94l-3.87 2.23v4.47-3.87 2.24-3.87-2.24v-4.47L2.73 10.59V19.53L10.47 24z"/>
+                </svg>
+              </div>
+            </div>
+            <!-- Godot -->
+            <div class="pf-icon" style="--i:1; --k:0.5">
+              <div class="pf-tile" style="background:linear-gradient(135deg,#232b38,#161c26)">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/6/6a/Godot_icon.svg"
+                  alt="Godot Engine" width="100%" height="100%"
+                  style="display:block; width:72%; height:72%; object-fit:contain;" aria-hidden="true"
+                  onerror="this.style.display='none';this.nextElementSibling.style.display='block';" />
+                <svg viewBox="0 0 24 24" width="68%" height="68%" fill="#478cbf" style="display:none;" aria-hidden="true">
+                  <path d="M4.68 1.48a1.32 1.32 0 0 0-.69.21l-2.73 1.8a1.32 1.32 0 0 0-.4 1.76l1.23 2.11A10.8 10.8 0 0 0 1.2 9.56H.9a.9.9 0 0 0-.9.9v2.4a.9.9 0 0 0 .9.9h.3c.1.72.28 1.42.54 2.08l-1.23 2.1a1.32 1.32 0 0 0 .4 1.77l2.73 1.8c.55.36 1.28.2 1.64-.34l1.24-1.85c1.4.65 2.95 1.03 4.58 1.08v1.3a.9.9 0 0 0 .9.9h2.4a.9.9 0 0 0 .9-.9v-1.3c1.63-.05 3.18-.43 4.58-1.08l1.24 1.85a1.32 1.32 0 0 0 1.64.34l2.73-1.8a1.32 1.32 0 0 0 .4-1.77l-1.23-2.1c.26-.66.44-1.36.54-2.08h.3a.9.9 0 0 0 .9-.9v-2.4a.9.9 0 0 0-.9-.9h-.3a10.8 10.8 0 0 0-.89-2.2l1.23-2.11a1.32 1.32 0 0 0-.4-1.76l-2.73-1.8a1.32 1.32 0 0 0-1.64.34L18.4 3.33A10.7 10.7 0 0 0 14.1 2.2V.9a.9.9 0 0 0-.9-.9h-2.4a.9.9 0 0 0-.9.9v1.3c-1.47.1-2.85.5-4.1 1.13L4.82 1.54a1.32 1.32 0 0 0-.14-.06zm7.32 4.02c4.08 0 7.4 3.32 7.4 7.4 0 4.08-3.32 7.4-7.4 7.4s-7.4-3.32-7.4-7.4c0-4.08 3.32-7.4 7.4-7.4zm-3.3 4.2a2.1 2.1 0 1 0 0 4.2 2.1 2.1 0 0 0 0-4.2zm6.6 0a2.1 2.1 0 1 0 0 4.2 2.1 2.1 0 0 0 0-4.2zm-4.8 6.3a.6.6 0 0 0-.6.6v1.2a.6.6 0 0 0 .6.6h.6a.6.6 0 0 0 .6-.6v-1.2a.6.6 0 0 0-.6-.6zm2.4 0a.6.6 0 0 0-.6.6v1.2a.6.6 0 0 0 .6.6h.6a.6.6 0 0 0 .6-.6v-1.2a.6.6 0 0 0-.6-.6z"/>
+                </svg>
+              </div>
+            </div>
+          </div>
+          <div class="pf-front">
+            <div class="pf-front-edge"></div>
+            <h3 class="pf-title">Game Development</h3>
+            <div class="pf-tags">
+              <span class="pf-tag">Unity</span>
+              <span class="pf-tag">Godot</span>
+              <span class="pf-tag">C# / GDScript</span>
+            </div>
+            <p class="pf-desc">Interactive 2D and 3D game projects exploring core game mechanics, physics, and
+              gameplay programming using Unity and Godot.</p>
+            <div class="pf-links">
+              <a href="https://github.com/Adarsh917-GIT" target="_blank" rel="noopener" class="pf-link"
+                onclick="event.stopPropagation()">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2z" />
+                </svg>
+                GitHub
+              </a>
+            </div>
+          </div>
+          <div class="pf-pill" aria-hidden="true">
+            <span class="pf-pill-icon" style="background:#111827"><img
+                src="https://upload.wikimedia.org/wikipedia/commons/1/19/Unity_Technologies_logo.svg" alt="Unity"
+                width="100%" height="100%" style="display:block; width:100%; height:100%; object-fit:contain; filter:brightness(0) invert(1);" /></span>
+            <span class="pf-pill-icon" style="background:#232b38"><img
+                src="https://upload.wikimedia.org/wikipedia/commons/6/6a/Godot_icon.svg" alt="Godot"
+                width="100%" height="100%" style="display:block; width:100%; height:100%; object-fit:contain;" /></span>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════
+     EDUCATION
+═══════════════════════════════════════════════ -->
+  <section id="education" class="section section-alt" aria-labelledby="education-heading">
+    <div class="container">
+      <div class="section-label reveal">Education</div>
+      <h2 id="education-heading" class="section-title reveal">Where I'm<br /><em class="accent-italic">learning.</em>
+      </h2>
+      <div class="timeline">
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-line"></div>
+          <div class="timeline-content">
+            <div class="timeline-meta">
+              <span class="timeline-year">2026 – 2030</span>
+              <span class="timeline-badge">Current</span>
+            </div>
+            <h3 class="timeline-degree">B.Tech in Artificial Intelligence &amp; Machine Learning</h3>
+            <p class="timeline-institution">Universal AI University</p>
+            <p class="timeline-detail">Specializing in deep learning, computer vision, NLP, and intelligent systems.
+              Building a strong foundation in both the theoretical and applied aspects of AI.</p>
+          </div>
+        </div>
+        <div class="timeline-item reveal" style="transition-delay:.1s">
+          <div class="timeline-dot timeline-dot-hollow"></div>
+          <div class="timeline-content">
+            <div class="timeline-meta">
+              <span class="timeline-year">2022 – 2026</span>
+            </div>
+            <h3 class="timeline-degree">Higher Secondary Education</h3>
+            <p class="timeline-institution">Maharashtra State Board</p>
+            <p class="timeline-detail">Completed Class XII with a focus on Science (PCM + Computer Science). Developed
+              an early interest in programming and digital media.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════
+     CONTACT
+═══════════════════════════════════════════════ -->
+  <section id="contact" class="section" aria-labelledby="contact-heading">
+    <div class="container">
+      <div class="section-label reveal">Contact</div>
+      <div class="contact-grid">
+        <div class="contact-intro reveal">
+          <h2 id="contact-heading" class="section-title">Let's build<br /><em class="accent-italic">something.</em></h2>
+          <p class="contact-sub">Got an idea, collaboration, or just want to say hi? My inbox is always open.</p>
+        </div>
+        <div class="contact-links reveal" style="transition-delay:.08s">
+          <a href="mailto:adarsh9843@gmail.com" class="contact-link">
+            <span class="contact-link-icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="4" width="20" height="16" rx="2" />
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+              </svg>
+            </span>
+            <div class="contact-link-body">
+              <div class="contact-link-label">Email</div>
+              <div class="contact-link-value">adarsh9843@gmail.com</div>
+            </div>
+            <svg class="contact-link-arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path d="M4.5 11.5 11.5 4.5M6 4.5h5.5V10" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"
+                stroke-linejoin="round" />
+            </svg>
+          </a>
+          <a href="https://www.linkedin.com/in/adarsh-rangarajan" target="_blank" rel="noopener" class="contact-link">
+            <span class="contact-link-icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+              </svg>
+            </span>
+            <div class="contact-link-body">
+              <div class="contact-link-label">LinkedIn</div>
+              <div class="contact-link-value">adarsh-rangarajan</div>
+            </div>
+            <svg class="contact-link-arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path d="M4.5 11.5 11.5 4.5M6 4.5h5.5V10" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"
+                stroke-linejoin="round" />
+            </svg>
+          </a>
+          <a href="https://github.com/Adarsh917-GIT" target="_blank" rel="noopener" class="contact-link">
+            <span class="contact-link-icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2z" />
+              </svg>
+            </span>
+            <div class="contact-link-body">
+              <div class="contact-link-label">GitHub</div>
+              <div class="contact-link-value">Adarsh917-GIT</div>
+            </div>
+            <svg class="contact-link-arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path d="M4.5 11.5 11.5 4.5M6 4.5h5.5V10" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"
+                stroke-linejoin="round" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════
+     FOOTER
+═══════════════════════════════════════════════ -->
+  <footer class="footer" role="contentinfo">
+    <div class="container footer-inner">
+      <span class="footer-brand">Adarsh Rangarajan</span>
+      <span class="footer-copy">© 2024 · Built with curiosity</span>
+      <div class="footer-socials">
+        <a href="mailto:adarsh9843@gmail.com" aria-label="Email" class="footer-social">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+            stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2" y="4" width="20" height="16" rx="2" />
+            <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+          </svg>
+        </a>
+        <a href="https://github.com/Adarsh917-GIT" target="_blank" rel="noopener" aria-label="GitHub"
+          class="footer-social">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+            <path
+              d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2z" />
+          </svg>
+        </a>
+        <a href="https://www.linkedin.com/in/adarsh-rangarajan" target="_blank" rel="noopener" aria-label="LinkedIn"
+          class="footer-social">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+            <path
+              d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+          </svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+
+</html>
